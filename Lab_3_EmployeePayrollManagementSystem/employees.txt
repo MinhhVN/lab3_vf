@@ -1,0 +1,15 @@
+E003, Emily Lloyd, Developer, 1300.0, 21, 250.0, active
+E004, David Miller, Developer, 1300.0, 21, 250.0, active
+E005, Emma Stone, Tester, 1870.0, 16, 180.0, active
+E006, Emma Wilson, Tester, 950.0, 20, 100.0, active
+E007, Frank Brown, HR, 1100.0, 22, 150.0, active
+E008, Grace Taylor, Developer, 1250.0, 24, 300.0, active
+E009, Henry Anderson, Manager, 2200.0, 19, 600.0, active
+E010, Ivy Thomas, Tester, 980.0, 18, 120.0, inactive
+E011, Jack Moore, Developer, 1400.0, 26, 350.0, active
+E012, Karen Lee, HR, 1050.0, 20, 80.0, active
+E013, Leo Martin, Manager, 2100.0, 17, 500.0, inactive
+E014, Nina Clark, Developer, 1350.0, 23, 280.0, active
+E015, Brooke Guest, Manager, 2050.0, 25, 380.0, active
+E020, Le Khoa, Manager, 5000000.0, 23, 100000.0, active
+E016, Le Khai, HR, 6000.0, 24, 50.0, active
